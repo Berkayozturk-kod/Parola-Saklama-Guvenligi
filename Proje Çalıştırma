@@ -1,0 +1,4 @@
+Kodu çalıştırmak için kullanılabilir
+git clone https://github.com/KULLANICI_ADI/parola-saklama-guvenligi.git
+cd parola-saklama-guvenligi
+python main.py
