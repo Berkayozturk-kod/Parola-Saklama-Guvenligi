@@ -31,26 +31,26 @@ Bir veriyi sabit uzunlukta bir özete dönüştüren matematiksel işlemdir.
 Hash işlemi sonucunda elde edilen değer, orijinal verinin özeti
 niteliğindedir.
 
-### 3. Düz Hash (Plain Hash)
+### 3. Düz Hash 
 
 Bir parolanın herhangi bir Salt (tuz) eklenmeden doğrudan hash
 algoritmasından geçirilmesiyle elde edilen hash değeridir.
 
-### 4. Tuzlu Hash (Salted Hash)
+### 4. Tuzlu Hash (Salt Hash)
 
 Parolaya ek güvenlik sağlamak amacıyla rastgele veriler (Salt) eklenerek
 hash işleminin uygulanmasıdır. Her parola için farklı bir Salt
 kullanılması, aynı parolanın farklı hash değerleri üretmesini sağlar.
 
-## 🛠️ Kullanılan Araçlar
+##  Kullanılan Araçlar
 
   Araç                 Açıklama
-  -------------------- -----------------------------------
+
   Python               Programlama dili
   hashlib              Hash işlemleri için Python modülü
   Sentetik Parolalar   Test verileri
 
-## 📊 Beklenen Sonuç
+##  Beklenen Sonuç
 
 Tuz kullanılması, aynı parolanın farklı hash değerleri üretmesini
 sağlar.
@@ -68,16 +68,3 @@ Güvenli parola saklama sürecinde:
 3.  Parola ve Salt birlikte hash işlemine tabi tutulur.
 4.  Elde edilen Salt ve hash değeri saklanır.
 5.  Kullanıcı giriş yaptığında parola doğrulaması yapılır.
-
-## Güvenlik Notu
-
-Bu projede gerçek kullanıcı parolaları yerine yalnızca sentetik
-parolalar kullanılmaktadır.
-
-Gerçek sistemlerde parola saklamak için SHA-256 gibi genel amaçlı hash
-algoritmaları tek başına kullanılmamalı; Argon2id, scrypt veya PBKDF2
-gibi parola türetme algoritmaları tercih edilmelidir.
-
-## 👨‍💻 Proje Türü
-
-Eğitim ve araştırma amaçlı parola güvenliği çalışması.
