@@ -1,9 +1,9 @@
-# 🔐 Parola Saklama Güvenliği
+#  Parola Saklama Güvenliği
 
 **Plaintext (Düz Metin), Düz Hash ve Tuzlu Hash (Salted Hash)
 Karşılaştırması**
 
-## 📌 Proje Hakkında
+##  Proje Hakkında
 
 Bu proje, sentetik parolalar kullanarak düz hash ve tuzlu hash (Salted
 Hash) yaklaşımlarını karşılaştıran bir parola güvenliği çalışmasıdır.
@@ -11,14 +11,14 @@ Hash) yaklaşımlarını karşılaştıran bir parola güvenliği çalışmasıd
 Çalışmada Python programlama dilinin `hashlib` modülü kullanılarak
 farklı parola saklama yöntemleri incelenmektedir.
 
-## 🎯 Projenin Amaçları
+##  Projenin Amaçları
 
 1.  Düz hash kavramını açıklamak.
 2.  Tuzlu hash (Salted Hash) kavramını açıklamak.
 3.  Düz hash ve tuzlu hash yöntemlerinin sonuçlarını karşılaştırmak.
 4.  Güvenli parola saklama şeması oluşturmak.
 
-## 📚 Temel Kavramlar
+##  Temel Kavramlar
 
 ### 1. Plaintext (Düz Metin)
 
@@ -59,7 +59,7 @@ Bu çalışma sonucunda düz hash ve tuzlu hash yöntemleri arasındaki
 farkların gözlemlenmesi ve tuz kullanımının parola saklama güvenliğine
 katkısının anlaşılması beklenmektedir.
 
-## 🔒 Güvenli Parola Saklama
+## Güvenli Parola Saklama
 
 Güvenli parola saklama sürecinde:
 
@@ -69,7 +69,7 @@ Güvenli parola saklama sürecinde:
 4.  Elde edilen Salt ve hash değeri saklanır.
 5.  Kullanıcı giriş yaptığında parola doğrulaması yapılır.
 
-## ⚠️ Güvenlik Notu
+## Güvenlik Notu
 
 Bu projede gerçek kullanıcı parolaları yerine yalnızca sentetik
 parolalar kullanılmaktadır.
