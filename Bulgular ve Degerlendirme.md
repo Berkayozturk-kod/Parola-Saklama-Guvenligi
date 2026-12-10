@@ -2,7 +2,7 @@
 
 ## 1. Düz Hash Bulguları
 
-Aynı parola her zaman aynı SHA-256 hash değerini üretir. Bu durum aynı parolaların tespit edilmesini kolaylaştırır.
+Aynı parola her zaman aynı hash değerini üretir. Bu durum aynı parolaların tespit edilmesini kolaylaştırır.
 
 ## 2. Tuzlu Hash Bulguları
 
